@@ -1,0 +1,26 @@
+Font Used:
+
+Title and Subtitle - Inter (https://fonts.google.com/specimen/Inter)
+Body - Nunito Sans (https://fonts.google.com/specimen/Nunito+Sans)
+
+---------------------------------------------------------------------------
+
+Color:
+
+Text Color
+
+White: #ffffff
+Grey: #707070 (Used in search field - Domain Section)
+Black/Dark Grey: #4a4a4a
+Green: #26A787
+
+
+Graphics & BG Color
+
+BG Color: #000000
+White: #ffffff
+Dark Grey: #4a4a4a
+Green: #26A787
+Stroke/line: #4a4a4a
+
+--------------------------------------------------------------------------------
